@@ -104,10 +104,18 @@ python cli.py run --brief "I need an assistant that answers HR policy questions 
 python cli.py chat --spec "./demo_runs/run_1_hr_policy/run_shore_hr_policy_assistant/agent.spec.yaml" --docs "./demo_runs/run_1_hr_policy/documents"
 ```
 
-### Launch the Streamlit Web Application
+### Launch the Interactive Web Application Locally
 ```bash
 streamlit run app.py
+# OR run the Vercel FastAPI Serverless Dashboard locally:
+python -m uvicorn api.index:app --reload --port 8000
 ```
+
+### Deploy to Vercel in 1-Click
+The repository is pre-configured with `vercel.json` and `api/index.py`:
+1. Go to **[vercel.com/new](https://vercel.com/new)**.
+2. Import **`MoHiT05os/OceanAI`**.
+3. Click **Deploy**. Vercel will build and deploy the live web application on a public URL!
 
 ---
 
