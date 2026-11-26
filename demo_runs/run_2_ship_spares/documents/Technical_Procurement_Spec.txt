@@ -1,0 +1,23 @@
+# TECHNICAL PROCUREMENT SPECIFICATION - VESSEL SPARE PARTS
+Specification ID: SPEC-TECH-MAR-2024-REV4
+Authorized for: Ocean Fleet Procurement, Vessel Superintendents, Port Engineers
+
+## 1. TESTING, COMPLIANCE, AND CLASS CERTIFICATION
+1.1 All fuel injection components, nozzle tips, and high-pressure fuel lines must comply with ISO 8217 standards and possess valid Class NK or DNV marine classification certificates.
+1.2 Main Engine Fuel Injector Nozzles (e.g. INJ-NOZ-701) must undergo hydrostatic pressure testing at 300 bar prior to dispatch.
+1.3 Non-OEM unauthorized replica gaskets are strictly prohibited for installation on high-pressure common rail engines; using uncertified gaskets immediately voids the OEM engine warranty.
+
+## 2. WARRANTY PROVISIONS
+2.1 OEM turbocharger bearings, starter motors, and rotating impellers carry a standard warranty of 18 months from delivery or 12 months operating hours, whichever occurs first.
+2.2 An extended marine warranty of 24 months is applicable only when procured alongside an authorized OEM maintenance service contract.
+
+## 3. FREIGHT SURCHARGES AND EMERGENCY EXPEDITION
+3.1 For critical vessel immobilization emergencies (AOG / VSO), emergency air freight may be requested with a standard 25% surcharge applied to catalogue prices, guaranteeing 48-hour dispatch.
+3.2 Standard packing, palletizing, and hazardous material container documentation carries a flat $50 handling fee per consignment.
+
+## 4. PACKAGING AND QUALITY REJECTION CRITERIA
+4.1 Electronic bridge navigation sensors (such as SNS-NAV-112) must be vacuum-sealed in moisture-barrier anti-static bags containing active desiccant packs conforming to MIL-STD.
+4.2 Delivery consignments exhibiting torn moisture barriers or saturated desiccant indicators shall be subject to immediate rejection, quarantined at the port warehouse, with formal non-conformance notice issued within 72 hours.
+
+## 5. MATERIAL COMPATIBILITY SPECIFICATIONS
+5.1 Bilge Pump Impellers fabricated from nickel-aluminum bronze (SKU PUMP-IMP-882) are fully seawater corrosion-resistant and certified for interchangeable service in both bilge pumping and ballast transfer circuits.

@@ -1,0 +1,9 @@
+SKU,Description,Category,Manufacturer,UnitPriceUSD,StockQty,WarehouseLocation,LeadTimeDays,MOQ
+PUMP-IMP-882,Bilge Pump Impeller Bronze,Pumps & Fluid,Alfa Laval Marine,485.00,32,Rotterdam Hub,7,1
+GSK-HP-104,High-Pressure Fuel Gasket Set,Fuel Systems,MAN Energy Solutions,35.00,140,Singapore Hub,3,10
+FLT-SEP-301,Centrifugal Oil Separator Filter,Separation Systems,Mitsubishi Heavy,120.00,85,Singapore Hub,5,5
+STR-MTR-440,Marine Auxiliary Diesel Starter Motor,Electrical Machinery,Wartsila Spares Marine,3450.00,8,Rotterdam Hub,14,1
+FLT-BWM-902,Ballast Water Filter Mesh 50 Micron,Ballast Treatment,Erma First Spares,1250.00,16,Rotterdam Hub,10,1
+VLV-HYD-550,Hydraulic Steering Gear Relief Valve,Steering Systems,Rolls-Royce Marine,890.00,24,Houston Hub,6,2
+SNS-NAV-112,Bridge Digital Gyro Repeater Sensor,Navigation Electronics,Sperry Marine,2100.00,12,Singapore Hub,4,1
+INJ-NOZ-701,Main Engine Fuel Injector Nozzle 300bar,Fuel Systems,MAN Energy Solutions,620.00,45,Rotterdam Hub,8,4

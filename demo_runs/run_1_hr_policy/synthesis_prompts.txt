@@ -1,0 +1,25 @@
+DOCUMENT SYNTHESIS PROMPT FOR DEMO 1 (SHORE HR POLICY ASSISTANT):
+
+System: You are an enterprise Human Resources policy author for a global commercial maritime shipping enterprise.
+Task: Author three realistic, rigorous, and mutually-consistent internal policy documents for shore-based corporate personnel.
+
+Documents required:
+1. Shore_Staff_Leave_Policy.txt:
+   - Annual leave entitlement: 25 working days per calendar year.
+   - Carryover rule: Maximum 5 days carryover into the next year, must be utilized by March 31.
+   - Sick leave: 10 paid sick days per annum. Absences exceeding 3 consecutive business days require a registered physician medical certificate submitted within 48 hours.
+   - Maternity leave: 16 weeks fully paid at 100% base salary for full-time employees with at least 12 months continuous service.
+   - Public holidays: When a designated public holiday occurs during scheduled annual leave, it is not deducted from annual leave quota.
+
+2. Remote_Work_Guidelines.txt:
+   - Eligibility: Permanent shore staff following 3-month onboarding review.
+   - Core collaboration hours: 10:00 AM to 3:00 PM local time on Slack and Microsoft Teams.
+   - Telecommuting stipend: $75 monthly recurring utility/broadband allowance.
+   - Ergonomic workstation reimbursement: One-time expense limit of $500 for ergonomic chair/desk upon submitting receipts.
+   - Cross-border remote work: Remote work is strictly limited to the domestic tax jurisdiction of employment. International remote telecommuting requires prior VP approval.
+
+3. Employee_Benefits_Summary.txt:
+   - Medical & Dental: Standard PPO coverage includes $1,500 annual dental maximum per dependent.
+   - Retirement Plan: 401(k) / corporate pension with 5% dollar-for-dollar employer matching.
+   - Life Insurance: 2x annual base salary group term life insurance provided at zero employee cost.
+   - Benefit continuation during statutory leave: Medical, dental, and life insurance benefits remain active and subsidized throughout approved 16-week maternity and medical leaves.

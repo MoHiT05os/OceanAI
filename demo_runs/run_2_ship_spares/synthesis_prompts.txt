@@ -1,0 +1,16 @@
+DOCUMENT SYNTHESIS PROMPT FOR DEMO 2 (SHIP-SPARES PROCUREMENT ASSISTANT):
+
+System: You are a Marine Engineering & Technical Procurement Lead for OceanAI Fleet Management.
+Task: Author a realistic ship-spares procurement catalogue CSV and a technical procurement specification document.
+
+Files required:
+1. spares_catalogue.csv:
+   - Part SKU, Description, Component Category, OEM Manufacturer, Unit Price (USD), Stock Quantity, Warehouse Location, Lead Time Days, Minimum Order Quantity (MOQ).
+   - Sample parts: Bilge Pump Impeller (PUMP-IMP-882, $485.00, Bronze, 7 days lead), Fuel Gasket (GSK-HP-104, $35.00, 140 stock, Singapore), Marine Centrifugal Separator Filters (FLT-SEP-301, $120.00, MOQ 5), Starter Motor (STR-MTR-440, Wartsila, $3,450.00), Ballast Water Filter Mesh (FLT-BWM-902, $1,250.00, Rotterdam).
+
+2. Technical_Procurement_Spec.txt:
+   - Mandatory testing and class certification: ISO 8217 compliance and Class NK / DNV certification required for all fuel injection equipment. Pressure testing at 300 bar.
+   - Warranty conditions: 18 months from delivery or 12 months operating hours for OEM bearings and rotating parts. Extended marine warranty is 24 months with OEM contract.
+   - Expedited shipping: Air freight surcharge is 25% of catalogue value with guaranteed 48-hour dispatch from Rotterdam or Singapore hubs.
+   - Packaging standards: Electronic bridge sensors must be vacuum-sealed in anti-static packaging with desiccant packs conforming to MIL-STD. Broken desiccant seals result in immediate rejection, quarantine, and 72-hour supplier notice.
+   - Compatibility: Nickel-aluminum bronze impellers (PUMP-IMP-882) are saltwater resistant and approved for both bilge and ballast duties. Non-OEM gasket copies are strictly prohibited on high-pressure common rail engines.
