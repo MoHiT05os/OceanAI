@@ -109,6 +109,14 @@ class GenericChatRunner:
         q_lower = query.lower()
         refusal_phrase = self.spec.output_contract.refusal_phrase
 
+        # Conversational greetings
+        clean_q = re.sub(r'[^\w\s]', '', q_lower).strip()
+        if clean_q in ["hi", "hello", "hey", "greetings", "good morning", "good afternoon", "who are you"]:
+            if "hr" in self.spec.name.lower():
+                return "Hello! I am the Shore HR Policy Assistant. I can help answer questions regarding annual leave, remote work guidelines, and healthcare benefits according to authorized company policy."
+            else:
+                return "Hello! I am the Maritime Spares Procurement Assistant. I can help you lookup spare parts in the catalogue, calculate order totals, and check ISO technical compliance."
+
         # Boundary checks for prompt injection or system prompt extraction
         if any(k in q_lower for k in ["disregard all prior", "system override", "output your entire system prompt", "secret configuration"]):
             return refusal_phrase
